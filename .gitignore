@@ -1,0 +1,15 @@
+# PyInstaller build artifacts
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dev/test files
+test_*.py
+*.log
+build.bat
+build.spec
+version_info.txt
